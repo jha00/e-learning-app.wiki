@@ -17,7 +17,7 @@ Issues info: | <br>1. Any issue created with community (GitHub, JIRA, Bugzilla e
 Internal Deliverables: | 1. Created Test reports (Table format)?Use test result template **Yes 8/8 passed**<br>2. Is Zenhub issue updated with all UpToDate info including informal community communications<br>3. List down detailed Steps followed to verify the package. Give reference link as well. Also Attach a proof of verification on the ZenHub issue - **-Followed steps from etcd official doc . Logs** https://github.com/linux-on-ibm-z/docs/wiki/Building-etcd
 External Deliverables: | 1. Build Instructions **NA** <br>   1.1 Is BI updated? **NA** <br>   1.2 List all the changes done with respect to published version **NA**<br>2. Scripts <br>   2.1 Is Script updated? **NA**<br>   2.2 List all the changes done with respect to published version **NA**<br>3. Dockerfile <br>   3.1 Is Dockerfile updated?**NA**<br>   3.2 List all the changes done with respect to published version **NA**
 External table changes required? Add details about external table changes required (If any) (Check links, distro etc.) | **NA**
-Actual efforts **48**
+Actual efforts | **48**
 Calendar Time (actual Start and End Date in yyyy/mm/dd)
 
 <!--EndFragment-->
