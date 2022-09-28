@@ -6,8 +6,7 @@ Tasks | Details
 -- | --
 Check the Latest stable version | **v3.5.5**  (https://github.com/etcd-io/etcd)
 Provide list of supported distros mentioned by community. Share link for reference.<br><br>Add support for following Distros:<br> RHEL 7.8, RHEL 7.9, RHEL 8.4, RHEL 8.6, RHEL 9.0, SLES12 SP5, SLES15 SP3, SLES15 SP4, Ubuntu 18.04(LTS), Ubuntu 20.04(LTS), Ubuntu 22.04 <br> Supported distro list should match what community claims. If any community claimed distro is not worked on, give appropriate reasons. | **Community does not mention specific distros. All Linux distros are supported , Added support to following distros: RHEL 7.8, RHEL 7.9, RHEL 8.4, RHEL 8.6, RHEL 9, ubuntu 18.04, Ubuntu 20.04, Ubuntu 22.04**
-Package available in distribution? If yes, list distos along with versions available | **Yes Ubuntu 18.04 has 3.2.17 ,Ubuntu 20.04 has 3.2.26 ,Ubuntu 21.04 has 3.3.25 RHEL (7.8, 7.9) have 3.2.32**
-
+Package available in distribution? If yes, list distos along with versions available | **Ubuntu 18.04 has 3.2.17 Ubuntu 20.04 has 3.2.26 Ubuntu 22.04 has 3.3.25 , RHEL (7.8, 7.9) have 3.2.32**
 Languages used – List all the languages used in Source. | ****Go 95.4% , Other 4.6%**** <br>
 CI/CD info: <br> Community using any CI/CD tool? Yes/No<br>If yes, answer questions in the next column for each CI/CD tools<br><br>If Z is not already part of CI then look for chances to add Z support, share details like how to enable, etc, discussion is needed before we decide what to do. | Yes (CI link) or No public/private CI/CD info. found **Yes**<br>1. Is Z part of the CI? If yes, working properly & build succ? **-Yes** <br> 2. List archs being built **-**linux-amd64 , linux-386, darwin-amd64 , darwin arm64 , window-amd64 , linux-arm,linux-arm64,linux-ppc64le,linux-s390x****<br>3. Is the package cross compiled? **-Yes**<br>4. Is this CI responsible for releasing any build artifact (e.g., binary/docker image/operator)**-NO** <br>5. Is this CI for build only?**-NO**<br>6. Is testing part of the CI (What kind of testing. E.g. unit test, integration test)**-Yes ,Unit test** <br>7. Is CI part of PR checks or PR merge commits? **Yes**
 Binary info:<br>Are Binaries (in any format) available? If yes, provide details: <br><br>If Binary is not available for Z then look for chances to add Z support, share details like how to enable, etc, discussion is needed before we decide what to do. | 1. List all architectures (including no-arch/no-mention) for which binaries are available and share link to download- **amd64,arm64,pp64le,s390x https://github.com/etcd-io/etcd/releases**<br>2. Provide details on how it is built e.g. cross vs native -**Cross build** <br>3. Tools being used to create binary <br>4. CI responsible for releasing the binary<br>5. Is emulator used? **Yes qemu**<br>6. Verify/test binaries and share results.
@@ -17,9 +16,9 @@ PR info:<br> Are there any code changes needed for this release?If Yes, If yes, 
 Issues info: | <br>1. Any issue created with community (GitHub, JIRA, Bugzilla etc)?If Yes, provide issue link **NO**<br>2. Check if there are existing open issues/PR’s and if it’s still valid for this release- **NO**
 Internal Deliverables: | 1. Created Test reports (Table format)?Use test result template **Yes 8/8 passed**<br>2. Is Zenhub issue updated with all UpToDate info including informal community communications **NA**<br>3. List down detailed Steps followed to verify the package. Give reference link as well. Also Attach a proof of verification on the ZenHub issue - **-Followed steps from etcd official doc . Logs** https://github.com/linux-on-ibm-z/docs/wiki/Building-etcd
 External Deliverables: | 1. Build Instructions **NA** <br>   1.1 Is BI updated? **NA** <br>   1.2 List all the changes done with respect to published version **NA**<br>2. Scripts <br>   2.1 Is Script updated? **NA**<br>   2.2 List all the changes done with respect to published version **NA**<br>3. Dockerfile <br>   3.1 Is Dockerfile updated?**NA**<br>   3.2 List all the changes done with respect to published version **NA**
-External table changes required? Add details about external table changes required (If any) (Check links, distro etc.) | **NA**
-Actual efforts | **48**
-Calendar Time (actual Start and End Date in yyyy/mm/dd)
+External table changes required? Add details about external table changes required (If any) (Check links, distro etc.) | **No change required**
+Actual efforts | **57**
+Calendar Time | **2022/09/21 - 2022/09/28**
 
 <!--EndFragment-->
 </body>
